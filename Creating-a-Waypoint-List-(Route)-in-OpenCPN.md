@@ -7,5 +7,7 @@ OpenCPN provides a route-creation tool through it's left side-bar. A new route i
 
 The name of the route must always be **"OpenCPN Route"**, since this string will be used by vsfrouter in order to generate the correct translation into VSF/VS:NG format.
 Once the name for the new route has been set, it needs to be exported. This is accomplished through the context-menu again, by using the "Copy to KML" command. 
+
 ![Exporting the Route from OpenCPN](https://github.com/srothe-oslo/VSF-Routing/blob/main/Manual_Images/OpenCPN-Export.JPG)
-This copies the entire waypoint list in KML format into the clipboard. Paste it into a texteditor (e.g. Notepad) window and save as .KML file. 
+
+Use KML Standard as export format, since it is the only one supported by vsfrouter. This copies the entire waypoint list in KML format into the clipboard. Paste it into a texteditor (e.g. Notepad) of your choice and save as .KML file. This file is ready to be imported into vsfrouter.
