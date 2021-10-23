@@ -4,6 +4,7 @@ OpenCPN is a OpenSource navigational chart plotter. The software comes with a se
 ## Create and export a Route in OpenCPN
 OpenCPN provides a route-creation tool through it's left side-bar. A new route is created by simply "clicking together" the waypoints on the navigational chart screen. Once a route is finished, it can be right-clicked, which provides a context menu. From this menu, the settings dialog for the route is available
 ![Naming the Route in OpenCPN](https://github.com/srothe-oslo/VSF-Routing/blob/main/Manual_Images/OPenCPN_Route_naming.JPG)
+
 The name of the route must always be **"OpenCPN Route"**, since this string will be used by vsfrouter in order to generate the correct translation into VSF/VS:NG format.
 Once the name for the new route has been set, it needs to be exported. This is accomplished through the context-menu again, by using the "Copy to KML" command. 
 ![Exporting the Route from OpenCPN](https://github.com/srothe-oslo/VSF-Routing/blob/main/Manual_Images/OpenCPN-Export.JPG)
