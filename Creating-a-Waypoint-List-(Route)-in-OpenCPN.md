@@ -14,7 +14,10 @@ Make sure your route consists of a **maximum of 64 waypoints**. This is the maxi
 ![Exporting the Route from OpenCPN](https://github.com/srothe-oslo/VSF-Routing/blob/main/Manual_Images/OpenCPN-Export.JPG)<br/>
 _Exporting the route from OpenCPN_
 
-Use KML Standard as export format, since it is the only one supported by vsfrouter. This copies the entire waypoint list in KML format into the clipboard. Paste it into a texteditor (e.g. Notepad) of your choice and save as .KML file. This file is ready to be imported into vsfrouter. It is ok to rename the file to something with a meaning.
+Use KML Standard as export format, since it is the only one supported by vsfroute. This copies the entire waypoint list in KML format into the clipboard. 
+
+##Create the .KML file in a texteditor
+Paste the content of the clipboard into a texteditor (e.g. Notepad) of your choice and save as .KML file. This file is ready to be imported into vsfroute. It is ok to rename the file to something meaningful.
 
 
 ![Create a .KML file in a text editor](https://github.com/srothe-oslo/VSF-Routing/blob/main/Manual_Images/Textpad_KML.JPG)<br/>
