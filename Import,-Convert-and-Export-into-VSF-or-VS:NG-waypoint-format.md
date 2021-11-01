@@ -1,0 +1,6 @@
+VSF and VS:NG use a proprietory waypoint format, which is also very different between the two simulators. vsfroute provides a conversion for both Sims. This page describes the functionality of vfsroute.
+
+## Starting vfsroute
+vfsroute is a Python3 script which needs a Python3 installation (available at [Python3.org](https://www.python3.org). In order to start the script just doubleclick it and vfsroute will open in it's own window. You may need to make the script executable first.
+
+After a route was exported in KML format from either OpenCPN or OpenSeaMap, the waypoint list can be loaded into vfsroute. 
