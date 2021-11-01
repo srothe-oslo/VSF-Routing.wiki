@@ -16,7 +16,7 @@ _Exporting the route from OpenCPN_
 
 Use KML Standard as export format, since it is the only one supported by vsfroute. This copies the entire waypoint list in KML format into the clipboard. 
 
-##Create the .KML file in a texteditor
+## Create the .KML file in a texteditor
 Paste the content of the clipboard into a texteditor (e.g. Notepad) of your choice and save as .KML file. This file is ready to be imported into vsfroute. It is ok to rename the file to something meaningful.
 
 
