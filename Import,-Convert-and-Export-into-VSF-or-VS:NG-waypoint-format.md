@@ -6,6 +6,5 @@ vfsroute is a Python3 script which needs a Python3 installation (available at [P
 The vfsroute start-screen
 
 After a route was exported in KML format from either OpenCPN or OpenSeaMap, the waypoint list can be loaded into vfsroute. Use "File-->Open KML File..." in the menubar, in order to open a standard file dialog.
-![Standard dialog to open a KML file in vfsroute](https://github.com/srothe-oslo/VSF-Routing/blob/main/Manual_Images/vfsroute_openKMLfile.JPG)
-
+![Standard dialog to open a KML file in vfsroute](https://github.com/srothe-oslo/VSF-Routing/blob/main/Manual_Images/vfsroute_openKMLfile.JPG)<br/>
 Standard dialog to open (import) a KML file.
