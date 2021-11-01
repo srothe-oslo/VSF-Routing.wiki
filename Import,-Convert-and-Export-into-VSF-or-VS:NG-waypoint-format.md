@@ -2,5 +2,5 @@ VSF and VS:NG use a proprietory waypoint format, which is also very different be
 
 ## Starting vfsroute
 vfsroute is a Python3 script which needs a Python3 installation (available at [Python3.org](https://www.python3.org). In order to start the script just doubleclick it and vfsroute will open in it's own window. You may need to make the script executable first.
-
+![The vfsroute startscreen](https://github.com/srothe-oslo/VSF-Routing/Manual_Images/vsfroute_start-screen.jpg)
 After a route was exported in KML format from either OpenCPN or OpenSeaMap, the waypoint list can be loaded into vfsroute. 
