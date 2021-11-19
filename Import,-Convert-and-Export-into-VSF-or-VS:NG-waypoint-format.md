@@ -12,7 +12,8 @@ After a route was exported in KML format from either OpenCPN or OpenSeaMap, the 
 _Standard dialog to open (import) a KML file._
 
 ## Konverting the format between VS:NG and VSF
-After import, the imported KML is immediately konverted to VS:NG waypoint list format and displayed in the main window. 
+After import, the imported KML is immediately converted to VS:NG waypoint list format and displayed in the main window. 
+
 ![After Import: The waypoint list, formatted for VS:NG](https://github.com/srothe-oslo/VSF-Routing/blob/main/Manual_Images/VSF_Routing.JPG)<br/>
 _After Import: The waypoint list, formatted for VS:NG_
 
