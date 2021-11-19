@@ -1,5 +1,5 @@
 # vsfroute - The VSF and VS:NG Waypoint Converter
-vsfrouter, the VSF Waypoint Converter is a Python3 script which allows to convert waypoint lists in KML format, exported from navigational maps into the waypoint format used in VSF or VS:NG situation files. Currently, **vfsroute 0.8** supports OpenSeaMap and OpenCPN as valid waypoint sources.
+vsfrouter, the VSF Waypoint Converter is a Python3 script which allows to convert waypoint lists in KML format, exported from navigational maps into the waypoint format used in VSF or VS:NG situation files. Currently, **vfsroute-0.8** supports OpenSeaMap and OpenCPN as valid waypoint sources.
 
 ![The vsfroute Program Window](https://github.com/srothe-oslo/VSF-Routing/blob/main/Manual_Images/VSF_Routing.JPG)
 
