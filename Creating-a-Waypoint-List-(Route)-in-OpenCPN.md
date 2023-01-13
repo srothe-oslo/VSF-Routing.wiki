@@ -6,7 +6,7 @@ OpenCPN provides a route-creation tool through it's left side-bar. A new route i
 ![Naming the Route in OpenCPN](https://github.com/srothe-oslo/VSF-Routing/blob/main/Manual_Images/OPenCPN_Route_naming.JPG)<br/>
 _Naming the route in OpenCPN must always contain the keyword **OpenCPN**._
 
-The name of the route must always contain **"OpenCPN"**, since this string will be used by vsfrouter in order to generate the correct translation into VSF/VS:NG format. If you do not assign a name to the route, "OpenCPN Route" will be the (valid) default name. If you decide to assign a custom name, it is up to you to ensure it contains the keyword "OpenCPN".
+The name of the route must always contain **"OpenCPN"**, since this string will be used by vsfrouter in order to generate the correct translation into VSF/VS:NG format. If you do not assign a name to the route, the "Name" field in the settings dialog will be empty and "OpenCPN Route" will be the (valid) default name. If you decide to assign a custom name (e.g. enter something into the name field, it is up to you to ensure it contains the keyword "OpenCPN".
 
 **Examples:**
 * "OpenCPN Route" --> **Valid** this is the default for unnamed routes.
