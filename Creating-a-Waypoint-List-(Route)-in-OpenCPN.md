@@ -7,12 +7,14 @@ OpenCPN provides a route-creation tool through it's left side-bar. A new route i
 _Naming the route in OpenCPN must always contain the keyword **OpenCPN**._
 
 The name of the route must always contain **"OpenCPN"**, since this string will be used by vsfrouter in order to generate the correct translation into VSF/VS:NG format. If you do not assign a name to the route, "OpenCPN Route" will be the (valid) default name. If you decide to assign a custom name, it is up to you to ensure it contains the keyword "OpenCPN".
+
 **Examples:**
 * "OpenCPN Route" --> **Valid** this is the default for unnamed routes.
 * "OpenCPN Route Rostock--Helsinki" --> **Valid**
 * "Rostock--Helsinki from OpenCPN" --> **Valid**
 * "Open CPN Route" --> **NOT Valid!** (space in Keyword pattern)
 * "Opencpn Rostock--Helsinki" --> **NOT Valid!** (smallcaps for "CPN" in Keyword pattern)
+
 Once the name for the new route has been set, it needs to be exported. This is accomplished through a right-click on the route, by using the "Copy to KML" command. Choose **KML Standard** as export format when the dialog pops up. 
 
 Make sure your route consists of a **maximum of 64 waypoints**. This is the maximum, VSF and VS:NG can digest.
